@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+# Hi, I'm May Cho Oo 👋<br><br>Full-stack developer and Computer Science & Software Engineering graduate based in **Yangon, Myanmar**. I build practical web applications, role-based business workflows, and data-driven prototypes—focusing on clean architecture, reliable state handling, and shipping working products fast.<br><br>- 🌱 Final-year CS & SE undergraduate at **University of Computer Studies, Yangon** (awaiting degree conferral)<br>- 🛠️ Building web apps with **Laravel**, **PHP**, **React**, **Inertia.js**, **TypeScript/JavaScript**, and **Python**<br>- 📊 Exploring data analysis and applied machine learning with **Python**,, and **Google Earth Engine**<br>- 🏆 Hackathon finalist & full-stack intern with hands-on experience in enterprise workflows, RBAC, and rapid MVP delivery<br><br>---<br><br>## 🛠️ Tech Stack<br><br>**Languages & Frameworks**<br>- **Backend:** PHP, Laravel, Python, Django, FastAPI<br>- **Frontend:** React, Inertia.js, Tailwind CSS, HTML5, CSS3<br><br>**Databases & Tools**<br>- **Databases:** PostgreSQL, MySQL, SQLite, Prisma ORM<br>- **Workflow & Infra:** Git, Docker, Linux (Ubuntu), Windows, VS Code, PhpStorm, DBeaver, Postman<br><br>---<br><br>## 🚀 Highlighted Projects & Experience<br><br>- **Multi-Level E-Signature Expense Approval & QR Verification System** — Built with Laravel, React, and Inertia.js featuring role-based approval workflows, digital signatures, SHA-256 document verification, and PDF generation.<br>- **Recruitment Portal (Full-Stack Internship)** — Developed a role-protected recruitment platform using PHP, Laravel, PostgreSQL, Tailwind CSS, and Spatie Laravel-Permission.<br>- **TaxiMeikSwe (တက္ကစီမိတ်ဆွေ)** — Hackathon First Runner-Up project: a peer-to-peer taxi rental and driver-owner matching platform built with React, Express, PostgreSQL, Prisma, and AI-assisted matching.<br>- **AgriPredict Pro** — Climate-resilience hackathon prototype combining Google Earth Engine satellite imagery and Random Forest models for crop profitability insights.<br>-**Study-Sync** — Student community platform to study together with real time video call and messaging with Python Django.<br><br>---<br><br>## 📫 Connect With Me<br><br>- **GitHub:** [@may-cho](https://github.com/may-cho)<br>- **LinkedIn:** [@may-cho-oo(https://www.linkedin.com/in/may-cho-3363613b4]<br>- **Email:** [maychooo2002@gmail.com]
 
-<!--
-**may-cho/may-cho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=may-cho&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=may-cho&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=may-cho&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://komarev.com/ghpvc/?username=may-cho&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
